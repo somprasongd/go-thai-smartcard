@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/smc"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/smc"
 )
 
 func main() {
