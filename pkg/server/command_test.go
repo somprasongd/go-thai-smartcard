@@ -9,7 +9,7 @@ import (
 	"time"
 
 	"github.com/gorilla/websocket"
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
 )
 
 // The shapes a client may send, over either transport. set-options and

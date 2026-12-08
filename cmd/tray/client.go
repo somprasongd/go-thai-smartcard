@@ -10,8 +10,8 @@ import (
 	"time"
 
 	"github.com/gorilla/websocket"
-	"github.com/somprasongd/go-thai-smartcard/internal/discovery"
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/internal/discovery"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
 )
 
 type agentClient struct {

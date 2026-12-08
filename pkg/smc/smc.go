@@ -8,9 +8,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
-	"github.com/somprasongd/go-thai-smartcard/pkg/transport"
-	"github.com/somprasongd/go-thai-smartcard/pkg/util"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/transport"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/util"
 )
 
 // ErrNoReaders is returned when no reader is attached.

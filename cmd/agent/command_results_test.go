@@ -1,8 +1,8 @@
 package main
 
 import (
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
-	"github.com/somprasongd/go-thai-smartcard/pkg/smc"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/smc"
 	"testing"
 )
 

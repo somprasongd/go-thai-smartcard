@@ -19,9 +19,9 @@ import (
 	"strings"
 	"syscall"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/smc"
-	"github.com/somprasongd/go-thai-smartcard/pkg/transport"
-	"github.com/somprasongd/go-thai-smartcard/pkg/util"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/smc"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/transport"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/util"
 )
 
 func main() {

@@ -1,7 +1,7 @@
 package server
 
 import (
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
 	"net/http"
 	"runtime"
 )

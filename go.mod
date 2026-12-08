@@ -1,4 +1,4 @@
-module github.com/somprasongd/go-thai-smartcard
+module github.com/somprasongd/go-thai-smartcard/v6
 
 go 1.27.0
 

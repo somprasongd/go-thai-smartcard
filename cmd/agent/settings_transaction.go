@@ -11,11 +11,11 @@ import (
 	"reflect"
 	"sync"
 
-	"github.com/somprasongd/go-thai-smartcard/internal/atomicfile"
-	"github.com/somprasongd/go-thai-smartcard/internal/discovery"
-	"github.com/somprasongd/go-thai-smartcard/pkg/config"
-	"github.com/somprasongd/go-thai-smartcard/pkg/server"
-	"github.com/somprasongd/go-thai-smartcard/pkg/smc"
+	"github.com/somprasongd/go-thai-smartcard/v6/internal/atomicfile"
+	"github.com/somprasongd/go-thai-smartcard/v6/internal/discovery"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/config"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/server"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/smc"
 )
 
 // One coordinator belongs to the process, not to a particular listener's mux.

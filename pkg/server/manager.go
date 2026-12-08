@@ -13,8 +13,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/config"
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/config"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
 )
 
 type generation struct {

@@ -15,7 +15,7 @@ import (
 	"time"
 
 	"github.com/kardianos/service"
-	"github.com/somprasongd/go-thai-smartcard/pkg/config"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/config"
 )
 
 // serviceName is what the service is registered as on every platform. The

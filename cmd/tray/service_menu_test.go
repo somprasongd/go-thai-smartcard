@@ -2,8 +2,8 @@ package main
 
 import (
 	"fyne.io/systray"
-	"github.com/somprasongd/go-thai-smartcard/pkg/ctl"
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/ctl"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
 	"sync"
 	"testing"
 )

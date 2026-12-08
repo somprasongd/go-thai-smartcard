@@ -7,8 +7,8 @@ import (
 	"log"
 	"time"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
-	"github.com/somprasongd/go-thai-smartcard/pkg/transport"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/transport"
 )
 
 // ControlKind selects what a Control asks the read loop to do.

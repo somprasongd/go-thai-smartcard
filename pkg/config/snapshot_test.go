@@ -4,7 +4,7 @@ import (
 	"crypto/sha256"
 	"encoding/hex"
 	"fmt"
-	"github.com/somprasongd/go-thai-smartcard/internal/atomicfile"
+	"github.com/somprasongd/go-thai-smartcard/v6/internal/atomicfile"
 	"path/filepath"
 	"sync"
 	"testing"

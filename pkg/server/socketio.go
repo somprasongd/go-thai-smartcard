@@ -5,7 +5,7 @@ import (
 	"log"
 
 	socketio "github.com/somprasongd/go-socketio-v4"
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
 )
 
 // commandEvent is the socket.io event a client emits to reach the agent's

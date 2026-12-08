@@ -8,7 +8,7 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/transport"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/transport"
 )
 
 func TestTraceRoundTrip(t *testing.T) {

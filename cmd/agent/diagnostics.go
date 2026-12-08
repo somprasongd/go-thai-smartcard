@@ -1,14 +1,14 @@
 package main
 
 import (
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
 	"os"
 	"path/filepath"
 	"runtime"
 	"strings"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/config"
-	"github.com/somprasongd/go-thai-smartcard/pkg/server"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/config"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/server"
 )
 
 func diagnosticSnapshot(path string, managed bool, logging, configured config.Logging) server.DiagnosticSnapshot {

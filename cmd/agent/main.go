@@ -20,11 +20,11 @@ import (
 	"sync"
 	"syscall"
 
-	"github.com/somprasongd/go-thai-smartcard/internal/discovery"
-	"github.com/somprasongd/go-thai-smartcard/pkg/config"
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
-	"github.com/somprasongd/go-thai-smartcard/pkg/server"
-	"github.com/somprasongd/go-thai-smartcard/pkg/smc"
+	"github.com/somprasongd/go-thai-smartcard/v6/internal/discovery"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/config"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/server"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/smc"
 )
 
 // version is overridden at build time with -ldflags "-X main.version=…".

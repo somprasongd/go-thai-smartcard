@@ -145,6 +145,13 @@ Semantic Versioning, on the API surface rather than the commit count:
 - **MINOR** — new capability, e.g. a new config key or a new broadcast event
 - **PATCH** — bug fixes only
 
+The module path carries the major version: `/v6` since the 6.x releases, in
+`go.mod` and in every import. A MAJOR release changes both to `/vN` in the same
+commit. `go build` does not check this — `v2.0.0` to `v6.2.0` were tagged
+without the suffix and can not be required. Before tagging, resolve the pushed
+commit through the new path:
+`go list -m github.com/somprasongd/go-thai-smartcard/vN@<commit>` must succeed.
+
 ### 2. Version the changelog, then commit it
 
 In `CHANGELOG.md`, replace the `[Unreleased]` heading with

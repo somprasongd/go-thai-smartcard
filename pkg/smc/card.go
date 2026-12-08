@@ -3,8 +3,8 @@ package smc
 import (
 	"log"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/apdu"
-	"github.com/somprasongd/go-thai-smartcard/pkg/transport"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/apdu"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/transport"
 )
 
 // CardReader reads the laser code from the card applet.

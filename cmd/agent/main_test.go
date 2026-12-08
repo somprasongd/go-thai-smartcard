@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
-	"github.com/somprasongd/go-thai-smartcard/pkg/smc"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/smc"
 )
 
 // newTestController wires a controller onto a buffered broadcast channel, so a

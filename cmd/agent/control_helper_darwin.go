@@ -20,7 +20,7 @@ import (
 	"time"
 
 	"github.com/kardianos/service"
-	"github.com/somprasongd/go-thai-smartcard/pkg/ctl"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/ctl"
 )
 
 // serviceOps is what the helper is allowed to do to the agent service. It is

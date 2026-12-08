@@ -1,7 +1,7 @@
 package main
 
 import (
-	"github.com/somprasongd/go-thai-smartcard/pkg/config"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/config"
 	"os"
 	"path/filepath"
 	"testing"

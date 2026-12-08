@@ -5,7 +5,7 @@ import (
 	"testing"
 
 	"fyne.io/systray"
-	"github.com/somprasongd/go-thai-smartcard/pkg/ctl"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/ctl"
 )
 
 func TestAgentIndicatorReadiness(t *testing.T) {

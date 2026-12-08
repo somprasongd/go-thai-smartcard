@@ -21,7 +21,7 @@ import (
 	"strings"
 
 	toml "github.com/BurntSushi/toml"
-	"github.com/somprasongd/go-thai-smartcard/internal/atomicfile"
+	"github.com/somprasongd/go-thai-smartcard/v6/internal/atomicfile"
 )
 
 // Transport names accepted in [server] transports.

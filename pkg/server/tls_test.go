@@ -18,7 +18,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/config"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/config"
 )
 
 // writeCert writes a fresh self-signed pair named <base>.pem/<base>.key and

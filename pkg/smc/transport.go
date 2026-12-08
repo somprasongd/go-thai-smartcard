@@ -1,7 +1,7 @@
 package smc
 
 import (
-	"github.com/somprasongd/go-thai-smartcard/pkg/transport"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/transport"
 )
 
 // NewTransport returns the transport the library uses when no other one is

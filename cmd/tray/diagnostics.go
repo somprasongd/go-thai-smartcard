@@ -12,7 +12,7 @@ import (
 	"runtime"
 	"time"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
 )
 
 func (t *tray) troubleshoot(action string) {

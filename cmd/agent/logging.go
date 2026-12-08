@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/somprasongd/go-thai-smartcard/internal/logfile"
-	"github.com/somprasongd/go-thai-smartcard/pkg/config"
+	"github.com/somprasongd/go-thai-smartcard/v6/internal/logfile"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/config"
 )
 
 // startLogging leaves interactive runs on stderr unless file mode is explicit.

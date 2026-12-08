@@ -5,7 +5,7 @@ package main
 import (
 	"testing"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/ctl"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/ctl"
 )
 
 // TestDispatchControlWithRealKardianos queries dispatchControl through the

@@ -11,7 +11,7 @@ import (
 	"runtime"
 	"sync"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/ctl"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/ctl"
 )
 
 // Connection readiness takes precedence over service status: a foreground
