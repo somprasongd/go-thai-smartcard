@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/ctl"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/ctl"
 )
 
 // fakeOps answers whatever the test scripted, without touching launchd.

@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/transport"
-	"github.com/somprasongd/go-thai-smartcard/pkg/util"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/transport"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/util"
 )
 
 // ErrCardNil is returned when a reader is asked to read without a card.

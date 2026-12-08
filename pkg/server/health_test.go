@@ -2,7 +2,7 @@ package server
 
 import (
 	"encoding/json"
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
 	"net/http"
 	"net/http/httptest"
 	"strings"

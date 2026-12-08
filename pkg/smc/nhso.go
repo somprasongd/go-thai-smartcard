@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/apdu"
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
-	"github.com/somprasongd/go-thai-smartcard/pkg/transport"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/apdu"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/transport"
 )
 
 // NhsoReader reads the national health security applet.

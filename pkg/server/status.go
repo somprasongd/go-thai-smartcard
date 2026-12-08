@@ -5,7 +5,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
 )
 
 // StatusCache remembers the newest smc-status that passed the broadcast pump.

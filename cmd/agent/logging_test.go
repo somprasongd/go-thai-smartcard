@@ -3,7 +3,7 @@ package main
 import (
 	"bytes"
 	"errors"
-	"github.com/somprasongd/go-thai-smartcard/pkg/config"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/config"
 	"log"
 	"os"
 	"path/filepath"

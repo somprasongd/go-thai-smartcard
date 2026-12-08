@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/config"
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/config"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
 )
 
 // TestAPIReadersServesCachedStatus checks the route, the loopback guard and

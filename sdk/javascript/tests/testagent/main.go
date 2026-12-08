@@ -8,8 +8,8 @@ import (
 	"log"
 	"os"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
-	"github.com/somprasongd/go-thai-smartcard/pkg/server"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/server"
 )
 
 func main() {

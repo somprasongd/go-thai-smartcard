@@ -3,8 +3,8 @@ package main
 import (
 	"context"
 	"errors"
-	"github.com/somprasongd/go-thai-smartcard/pkg/smc"
-	"github.com/somprasongd/go-thai-smartcard/pkg/transport"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/smc"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/transport"
 	"reflect"
 	"testing"
 	"time"

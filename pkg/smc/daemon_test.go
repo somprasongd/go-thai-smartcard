@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
-	"github.com/somprasongd/go-thai-smartcard/pkg/smc"
-	"github.com/somprasongd/go-thai-smartcard/pkg/transport"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/smc"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/transport"
 )
 
 // scriptedTransport models what PC/SC actually does, which a plain fake cannot:

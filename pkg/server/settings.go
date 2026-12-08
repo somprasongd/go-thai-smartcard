@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/config"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/config"
 )
 
 // settingsHeader is the fixed custom header a write to /api/settings must

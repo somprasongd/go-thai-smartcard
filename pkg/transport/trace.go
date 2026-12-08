@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"sync"
 
-	"github.com/somprasongd/go-thai-smartcard/internal/atomicfile"
+	"github.com/somprasongd/go-thai-smartcard/v6/internal/atomicfile"
 )
 
 // Exchange is a single command/response APDU pair, stored as hex so that a

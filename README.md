@@ -106,11 +106,11 @@ through the sockets.
 
 ## Use in Go
 
-Import `github.com/somprasongd/go-thai-smartcard/pkg/smc` to read cards directly
-in your own Go program. See [library installation](docs/library.md) and the
-[standalone example](examples/read-card/main.go), which handles errors and closes
-the transport. The guide pins a current revision because `@latest` resolves to
-the older v1 API.
+Import `github.com/somprasongd/go-thai-smartcard/v6/pkg/smc` to read cards
+directly in your own Go program. The module path carries the `/v6` suffix; the
+path without it is the older v1 API. See [library installation](docs/library.md)
+and the [standalone example](examples/read-card/main.go), which handles errors
+and closes the transport.
 
 ## More documentation
 

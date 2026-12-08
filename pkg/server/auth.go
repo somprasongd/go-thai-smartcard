@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/config"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/config"
 )
 
 // socketGuard gates the card sockets. It sits in front of /ws and /socket.io/,

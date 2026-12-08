@@ -13,7 +13,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/somprasongd/go-thai-smartcard/internal/atomicfile"
+	"github.com/somprasongd/go-thai-smartcard/v6/internal/atomicfile"
 )
 
 // Options caps both each file and the retained history; zero age disables

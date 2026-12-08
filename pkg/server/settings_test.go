@@ -12,7 +12,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/config"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/config"
 )
 
 // newSettingsServer builds a mux with the settings routes wired to a temp

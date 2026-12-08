@@ -11,7 +11,7 @@ import (
 	"time"
 
 	"github.com/ebfe/scard"
-	"github.com/somprasongd/go-thai-smartcard/pkg/transport"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/transport"
 )
 
 // statusChangeTimeout bounds a single SCardGetStatusChange call.

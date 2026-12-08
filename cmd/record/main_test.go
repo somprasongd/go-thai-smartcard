@@ -5,8 +5,8 @@ import (
 	"context"
 	"encoding/hex"
 	"errors"
-	"github.com/somprasongd/go-thai-smartcard/pkg/transport"
-	"github.com/somprasongd/go-thai-smartcard/pkg/util"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/transport"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/util"
 	"path/filepath"
 	"testing"
 )

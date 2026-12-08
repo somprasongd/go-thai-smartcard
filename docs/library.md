@@ -20,19 +20,20 @@ In your own Go project:
 mkdir card-demo
 cd card-demo
 go mod init example.com/card-demo
-go get github.com/somprasongd/go-thai-smartcard/pkg/smc@c49ac0a1a9f226d2138ab13b9f9687cbaa60c1f7
+go get github.com/somprasongd/go-thai-smartcard/v6
 ```
 
-The revision is pinned deliberately: the current module path has no major-version
-suffix, so `@latest` resolves to the older v1.3.1 API rather than the v5 release.
-Go resolves the pinned commit to a pseudo-version. Do not add `/v5` to imports
-until the library itself adopts that module path.
+The module path carries the `/v6` suffix, so `@latest` is the newest v6 release.
+The path without the suffix is the older v1 API and stays on v1.3.1. Releases
+tagged before the suffix was added, `v6.2.0` back to `v2.0.0`, can not be
+required: Go rejects them because the module path does not match the major
+version.
 
 Copy [examples/read-card/main.go](../examples/read-card/main.go) into `main.go`,
 then run `go run .`. The example imports the public package directly:
 
 ```go
-import "github.com/somprasongd/go-thai-smartcard/pkg/smc"
+import "github.com/somprasongd/go-thai-smartcard/v6/pkg/smc"
 ```
 
 It checks transport initialization, waits for a card, reads it once, writes JSON

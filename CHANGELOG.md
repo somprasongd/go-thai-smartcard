@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Make the module requirable by version: `go.mod` declares
+  `github.com/somprasongd/go-thai-smartcard/v6` and every import carries the
+  suffix, so `go get github.com/somprasongd/go-thai-smartcard/v6` works. Tags
+  `v6.2.0` and older, back to `v2.0.0`, have no suffix and are still rejected by
+  Go; the path without `/v6` remains the v1 API (`v1.3.1`). Projects that
+  imported a pinned commit have to change their imports.
+
 ## [6.2.0] - 2026-10-14
 
 ### Added

@@ -5,9 +5,9 @@ import (
 	"log"
 	"time"
 
-	"github.com/somprasongd/go-thai-smartcard/pkg/model"
-	"github.com/somprasongd/go-thai-smartcard/pkg/smc"
-	"github.com/somprasongd/go-thai-smartcard/pkg/transport"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/model"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/smc"
+	"github.com/somprasongd/go-thai-smartcard/v6/pkg/transport"
 )
 
 const cardRetryInterval = 2 * time.Second

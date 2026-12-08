@@ -15,7 +15,7 @@ import (
 	"runtime"
 	"sync"
 
-	"github.com/somprasongd/go-thai-smartcard/internal/atomicfile"
+	"github.com/somprasongd/go-thai-smartcard/v6/internal/atomicfile"
 )
 
 const DefaultURL = "http://127.0.0.1:9898"
